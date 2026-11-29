@@ -1,188 +1,38 @@
 {
   "version": 1,
   "source": "the-odds-api.com",
-  "fetchedAt": "2026-11-28T15:40:35.768Z",
+  "fetchedAt": "2026-11-29T00:42:10.180Z",
   "market": "h2h",
   "region": "eu",
-  "remainingCredits": 445,
+  "remainingCredits": 444,
   "events": [
-    {
-      "home": "Angers",
-      "away": "RC Lens",
-      "commenceTime": "2026-11-28T16:15:00Z",
-      "best": {
-        "home": {
-          "price": 5.5,
-          "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
-        },
-        "draw": {
-          "price": 4.21,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
-        },
-        "away": {
-          "price": 1.74,
-          "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-11-28T15:39:56Z"
-        }
-      },
-      "consensus": {
-        "bookmakers": 22,
-        "probabilities": {
-          "home": 0.19383106520035978,
-          "draw": 0.23744305487044076,
-          "away": 0.5687258799291994
-        }
-      }
-    },
-    {
-      "home": "Le Havre",
-      "away": "Strasbourg",
-      "commenceTime": "2026-11-28T19:45:00Z",
-      "best": {
-        "home": {
-          "price": 3.45,
-          "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
-        },
-        "draw": {
-          "price": 3.78,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
-        },
-        "away": {
-          "price": 2.3,
-          "bookmaker": "LeoVegas (SE)",
-          "updatedAt": "2026-11-28T15:39:58Z"
-        }
-      },
-      "consensus": {
-        "bookmakers": 22,
-        "probabilities": {
-          "home": 0.29246174192329494,
-          "draw": 0.2729076138295862,
-          "away": 0.43463064424711884
-        }
-      }
-    },
-    {
-      "home": "Le Mans FC",
-      "away": "Lille",
-      "commenceTime": "2026-11-28T19:45:00Z",
-      "best": {
-        "home": {
-          "price": 4.4,
-          "bookmaker": "LeoVegas (SE)",
-          "updatedAt": "2026-11-28T15:39:58Z"
-        },
-        "draw": {
-          "price": 3.78,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
-        },
-        "away": {
-          "price": 2.02,
-          "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
-        }
-      },
-      "consensus": {
-        "bookmakers": 22,
-        "probabilities": {
-          "home": 0.23717361541147403,
-          "draw": 0.27052083823833833,
-          "away": 0.49230554635018753
-        }
-      }
-    },
-    {
-      "home": "Paris Saint Germain",
-      "away": "Lorient",
-      "commenceTime": "2026-11-28T19:45:00Z",
-      "best": {
-        "home": {
-          "price": 1.23,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
-        },
-        "draw": {
-          "price": 8,
-          "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
-        },
-        "away": {
-          "price": 17,
-          "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
-        }
-      },
-      "consensus": {
-        "bookmakers": 22,
-        "probabilities": {
-          "home": 0.8018576319393962,
-          "draw": 0.1277626493556771,
-          "away": 0.0703797187049268
-        }
-      }
-    },
-    {
-      "home": "Nice",
-      "away": "Troyes",
-      "commenceTime": "2026-11-28T19:45:00Z",
-      "best": {
-        "home": {
-          "price": 1.82,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
-        },
-        "draw": {
-          "price": 4.05,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
-        },
-        "away": {
-          "price": 5.1,
-          "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
-        }
-      },
-      "consensus": {
-        "bookmakers": 22,
-        "probabilities": {
-          "home": 0.5460452330376109,
-          "draw": 0.24859427714607016,
-          "away": 0.20536048981631888
-        }
-      }
-    },
     {
       "home": "Auxerre",
       "away": "Marseille",
       "commenceTime": "2026-11-29T14:00:00Z",
       "best": {
         "home": {
-          "price": 3.85,
+          "price": 3.8,
           "bookmaker": "LeoVegas (SE)",
-          "updatedAt": "2026-11-28T15:39:58Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "draw": {
           "price": 4,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "away": {
           "price": 2.06,
           "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
+          "updatedAt": "2026-11-29T00:42:09Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.2607842049406093,
-          "draw": 0.25007650910861073,
-          "away": 0.4891392859507801
+          "home": 0.2626136501940562,
+          "draw": 0.2538011115969402,
+          "away": 0.48358523820900373
         }
       }
     },
@@ -192,27 +42,27 @@
       "commenceTime": "2026-11-29T16:15:00Z",
       "best": {
         "home": {
-          "price": 2.47,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "price": 2.38,
+          "bookmaker": "Unibet (SE)",
+          "updatedAt": "2026-11-29T00:41:16Z"
         },
         "draw": {
-          "price": 3.85,
-          "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
+          "price": 3.75,
+          "bookmaker": "1xBet",
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "away": {
-          "price": 3,
-          "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
+          "price": 3.16,
+          "bookmaker": "BetOnline.ag",
+          "updatedAt": "2026-11-29T00:41:17Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.40347234498138895,
-          "draw": 0.26538251423423753,
-          "away": 0.3311451407843737
+          "home": 0.4197571977838999,
+          "draw": 0.2643577245617753,
+          "away": 0.3158850776543247
         }
       }
     },
@@ -222,27 +72,27 @@
       "commenceTime": "2026-11-29T19:45:00Z",
       "best": {
         "home": {
-          "price": 2.45,
-          "bookmaker": "Coolbet",
-          "updatedAt": "2026-11-28T15:39:57Z"
+          "price": 2.48,
+          "bookmaker": "Betfair",
+          "updatedAt": "2026-11-29T00:42:09Z"
         },
         "draw": {
           "price": 3.6,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "away": {
           "price": 3.2,
           "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
+          "updatedAt": "2026-11-29T00:42:09Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.40347409015782487,
-          "draw": 0.2831610331529313,
-          "away": 0.31336487668924395
+          "home": 0.40278286341999275,
+          "draw": 0.2843891126571464,
+          "away": 0.312828023922861
         }
       }
     },
@@ -254,25 +104,25 @@
         "home": {
           "price": 6.4,
           "bookmaker": "LeoVegas (SE)",
-          "updatedAt": "2026-11-28T15:39:58Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "draw": {
           "price": 5.03,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "away": {
           "price": 1.53,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         }
       },
       "consensus": {
-        "bookmakers": 18,
+        "bookmakers": 19,
         "probabilities": {
-          "home": 0.16291963687321026,
-          "draw": 0.1970389325534637,
-          "away": 0.640041430573326
+          "home": 0.16823882323177564,
+          "draw": 0.1965737829339694,
+          "away": 0.6351873938342549
         }
       }
     },
@@ -282,27 +132,27 @@
       "commenceTime": "2026-12-05T16:15:00Z",
       "best": {
         "home": {
-          "price": 1.56,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "price": 1.58,
+          "bookmaker": "Betfair",
+          "updatedAt": "2026-11-29T00:42:09Z"
         },
         "draw": {
           "price": 4.5,
           "bookmaker": "LeoVegas (SE)",
-          "updatedAt": "2026-11-28T15:39:58Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "away": {
-          "price": 6.8,
-          "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
+          "price": 6.75,
+          "bookmaker": "LeoVegas (SE)",
+          "updatedAt": "2026-11-29T00:41:15Z"
         }
       },
       "consensus": {
-        "bookmakers": 17,
+        "bookmakers": 18,
         "probabilities": {
-          "home": 0.6261180679785332,
-          "draw": 0.22361359570661898,
-          "away": 0.15026833631484798
+          "home": 0.6230231702831924,
+          "draw": 0.22250827510114016,
+          "away": 0.15446855461566755
         }
       }
     },
@@ -314,25 +164,25 @@
         "home": {
           "price": 1.33,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "draw": {
           "price": 5.9,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "away": {
           "price": 10.6,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         }
       },
       "consensus": {
-        "bookmakers": 17,
+        "bookmakers": 18,
         "probabilities": {
-          "home": 0.727966028252015,
-          "draw": 0.16769217436519632,
-          "away": 0.1043417973827888
+          "home": 0.728260392384903,
+          "draw": 0.16775998324580804,
+          "away": 0.10397962436928887
         }
       }
     },
@@ -342,27 +192,27 @@
       "commenceTime": "2026-12-05T19:45:00Z",
       "best": {
         "home": {
-          "price": 1.49,
-          "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "price": 1.48,
+          "bookmaker": "1xBet",
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "draw": {
-          "price": 4.93,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "price": 5.2,
+          "bookmaker": "Tipico",
+          "updatedAt": "2026-11-29T00:41:40Z"
         },
         "away": {
-          "price": 7.19,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "price": 7.4,
+          "bookmaker": "Betfair",
+          "updatedAt": "2026-11-29T00:42:09Z"
         }
       },
       "consensus": {
-        "bookmakers": 17,
+        "bookmakers": 18,
         "probabilities": {
-          "home": 0.6574394463667821,
-          "draw": 0.19792387543252596,
-          "away": 0.14463667820069206
+          "home": 0.6630204125487894,
+          "draw": 0.1961435387123502,
+          "away": 0.14083604873886024
         }
       }
     },
@@ -374,25 +224,25 @@
         "home": {
           "price": 1.48,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "draw": {
-          "price": 5,
-          "bookmaker": "Tipico",
-          "updatedAt": "2026-11-28T15:40:29Z"
+          "price": 4.9,
+          "bookmaker": "Betfair",
+          "updatedAt": "2026-11-29T00:42:09Z"
         },
         "away": {
-          "price": 7.8,
-          "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
+          "price": 7.5,
+          "bookmaker": "LeoVegas (SE)",
+          "updatedAt": "2026-11-29T00:41:15Z"
         }
       },
       "consensus": {
-        "bookmakers": 17,
+        "bookmakers": 18,
         "probabilities": {
-          "home": 0.6636851229378108,
-          "draw": 0.2005176328875939,
-          "away": 0.1357972441745953
+          "home": 0.659241530704293,
+          "draw": 0.20057774232066786,
+          "away": 0.14018072697503925
         }
       }
     },
@@ -404,25 +254,25 @@
         "home": {
           "price": 2.19,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "draw": {
           "price": 3.6,
           "bookmaker": "LeoVegas (SE)",
-          "updatedAt": "2026-11-28T15:39:58Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "away": {
           "price": 3.75,
-          "bookmaker": "LeoVegas (SE)",
-          "updatedAt": "2026-11-28T15:39:58Z"
+          "bookmaker": "Betfair",
+          "updatedAt": "2026-11-29T00:42:09Z"
         }
       },
       "consensus": {
-        "bookmakers": 17,
+        "bookmakers": 18,
         "probabilities": {
-          "home": 0.4586301890377125,
-          "draw": 0.27652702574332666,
-          "away": 0.26484278521896076
+          "home": 0.45725103092979064,
+          "draw": 0.27704033050452015,
+          "away": 0.26570863856568927
         }
       }
     },
@@ -434,25 +284,25 @@
         "home": {
           "price": 4.3,
           "bookmaker": "Betfair",
-          "updatedAt": "2026-11-28T15:40:27Z"
+          "updatedAt": "2026-11-29T00:42:09Z"
         },
         "draw": {
           "price": 3.85,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "away": {
           "price": 1.97,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:16Z"
         }
       },
       "consensus": {
         "bookmakers": 17,
         "probabilities": {
-          "home": 0.23401264933239635,
-          "draw": 0.26001405481377377,
-          "away": 0.5059732958538299
+          "home": 0.2375566808405526,
+          "draw": 0.26065246925560637,
+          "away": 0.501790849903841
         }
       }
     },
@@ -462,27 +312,27 @@
       "commenceTime": "2026-12-06T16:15:00Z",
       "best": {
         "home": {
-          "price": 1.89,
-          "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "price": 1.91,
+          "bookmaker": "Betfair",
+          "updatedAt": "2026-11-29T00:42:09Z"
         },
         "draw": {
           "price": 4.1,
           "bookmaker": "LeoVegas (SE)",
-          "updatedAt": "2026-11-28T15:39:58Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "away": {
           "price": 4.5,
           "bookmaker": "LeoVegas (SE)",
-          "updatedAt": "2026-11-28T15:39:58Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         }
       },
       "consensus": {
         "bookmakers": 17,
         "probabilities": {
-          "home": 0.521226253343392,
-          "draw": 0.24552499828543994,
-          "away": 0.23324874837116796
+          "home": 0.5183011049723757,
+          "draw": 0.2455110497237569,
+          "away": 0.23618784530386738
         }
       }
     },
@@ -494,17 +344,17 @@
         "home": {
           "price": 1.99,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:15Z"
         },
         "draw": {
           "price": 4.1,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:16Z"
         },
         "away": {
           "price": 3.85,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-11-28T15:39:56Z"
+          "updatedAt": "2026-11-29T00:41:16Z"
         }
       },
       "consensus": {

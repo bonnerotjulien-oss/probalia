@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "PROBALIA",
-  "updatedAt": "2026-11-28T15:40:35.994Z",
+  "updatedAt": "2026-11-29T00:42:10.357Z",
   "forecastPolicy": "Immutable pre-match 1N2, first available prediction retained; no retroactive market reconstruction",
   "records": [
     {
@@ -721,11 +721,98 @@
       },
       "oddsObservedAt": "2026-11-28T02:02:22.495Z",
       "result": null
+    },
+    {
+      "id": "2026-27|lille osc|aj auxerre",
+      "createdAt": "2026-11-29T00:42:10.357Z",
+      "scheduledAt": "2026-12-05T16:15:00Z",
+      "season": "2026-27",
+      "home": "Lille OSC",
+      "away": "AJ Auxerre",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.5625373759673844,
+      "pN": 0.2406983745718843,
+      "p2": 0.196764249460731,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.11452037451358037
+      },
+      "odds": {
+        "home": 1.58,
+        "draw": 4.5,
+        "away": 6.75,
+        "bookmakers": {
+          "home": "Betfair",
+          "draw": "LeoVegas (SE)",
+          "away": "LeoVegas (SE)"
+        }
+      },
+      "oddsObservedAt": "2026-11-29T00:42:10.180Z",
+      "result": null
+    },
+    {
+      "id": "2026-27|as monaco|angers sco",
+      "createdAt": "2026-11-29T00:42:10.357Z",
+      "scheduledAt": "2026-12-05T19:45:00Z",
+      "season": "2026-27",
+      "home": "AS Monaco FC",
+      "away": "Angers SCO",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.6419813767070441,
+      "pN": 0.21537528648715237,
+      "p2": 0.1426433368058034,
+      "score": {
+        "home": 2,
+        "away": 0,
+        "p": 0.11541084256654902
+      },
+      "odds": {
+        "home": 1.33,
+        "draw": 5.9,
+        "away": 10.6,
+        "bookmakers": {
+          "home": "1xBet",
+          "draw": "1xBet",
+          "away": "1xBet"
+        }
+      },
+      "oddsObservedAt": "2026-11-29T00:42:10.180Z",
+      "result": null
+    },
+    {
+      "id": "2026-27|rc strasbourg|fc lorient",
+      "createdAt": "2026-11-29T00:42:10.357Z",
+      "scheduledAt": "2026-12-05T19:45:00Z",
+      "season": "2026-27",
+      "home": "RC Strasbourg Alsace",
+      "away": "FC Lorient",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.42213832859787714,
+      "pN": 0.2759850013401844,
+      "p2": 0.3018766700619381,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.13163176077719507
+      },
+      "odds": {
+        "home": 2.19,
+        "draw": 3.6,
+        "away": 3.75,
+        "bookmakers": {
+          "home": "1xBet",
+          "draw": "LeoVegas (SE)",
+          "away": "Betfair"
+        }
+      },
+      "oddsObservedAt": "2026-11-29T00:42:10.180Z",
+      "result": null
     }
   ],
   "summary": {
     "n": 16,
-    "pending": 6,
+    "pending": 9,
     "accuracy": 0.625,
     "scoreAccuracy": 0.0625,
     "brier": 0.18263881643226462,
