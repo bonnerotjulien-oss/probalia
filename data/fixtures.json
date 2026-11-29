@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "football-data.org",
-  "fetchedAt": "2026-11-29T00:42:10.141Z",
+  "fetchedAt": "2026-11-29T15:42:45.749Z",
   "competition": "FL1",
   "season": 2026,
   "matches": [
@@ -743,7 +743,7 @@
     {
       "id": 559619,
       "utcDate": "2026-11-29T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "AJ Auxerre",
       "away": "Olympique de Marseille"
     },
