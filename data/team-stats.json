@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-29T16:23:13.890Z",
+  "fetchedAt": "2026-11-30T20:23:08.907Z",
   "source": "football-data.co.uk match statistics, where available",
   "matches": [
     {
@@ -7291,6 +7291,168 @@
         "shots": 19,
         "onTarget": 9,
         "corners": 5
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "season": "2026-27",
+      "home": "stade brestois",
+      "away": "paris fc",
+      "homeStats": {
+        "goals": 1,
+        "shots": 17,
+        "onTarget": 3,
+        "corners": 3
+      },
+      "awayStats": {
+        "goals": 0,
+        "shots": 18,
+        "onTarget": 8,
+        "corners": 5
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "home": "angers sco",
+      "away": "rc lens",
+      "homeStats": {
+        "goals": 2,
+        "shots": 11,
+        "onTarget": 4,
+        "corners": 3
+      },
+      "awayStats": {
+        "goals": 5,
+        "shots": 22,
+        "onTarget": 8,
+        "corners": 2
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "home": "le havre ac",
+      "away": "rc strasbourg",
+      "homeStats": {
+        "goals": 1,
+        "shots": 10,
+        "onTarget": 2,
+        "corners": 5
+      },
+      "awayStats": {
+        "goals": 3,
+        "shots": 26,
+        "onTarget": 14,
+        "corners": 3
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "home": "le mans",
+      "away": "lille osc",
+      "homeStats": {
+        "goals": 2,
+        "shots": 15,
+        "onTarget": 5,
+        "corners": 6
+      },
+      "awayStats": {
+        "goals": 1,
+        "shots": 10,
+        "onTarget": 3,
+        "corners": 3
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "home": "ogc nice",
+      "away": "troyes",
+      "homeStats": {
+        "goals": 4,
+        "shots": 17,
+        "onTarget": 7,
+        "corners": 7
+      },
+      "awayStats": {
+        "goals": 1,
+        "shots": 12,
+        "onTarget": 2,
+        "corners": 7
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "season": "2026-27",
+      "home": "paris saint germain",
+      "away": "fc lorient",
+      "homeStats": {
+        "goals": 2,
+        "shots": 26,
+        "onTarget": 12,
+        "corners": 10
+      },
+      "awayStats": {
+        "goals": 0,
+        "shots": 6,
+        "onTarget": 1,
+        "corners": 4
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "season": "2026-27",
+      "home": "aj auxerre",
+      "away": "olympique de marseille",
+      "homeStats": {
+        "goals": 0,
+        "shots": 17,
+        "onTarget": 4,
+        "corners": 7
+      },
+      "awayStats": {
+        "goals": 2,
+        "shots": 13,
+        "onTarget": 5,
+        "corners": 7
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "season": "2026-27",
+      "home": "toulouse fc",
+      "away": "stade rennais",
+      "homeStats": {
+        "goals": 3,
+        "shots": 9,
+        "onTarget": 4,
+        "corners": 2
+      },
+      "awayStats": {
+        "goals": 2,
+        "shots": 22,
+        "onTarget": 7,
+        "corners": 10
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "season": "2026-27",
+      "home": "olympique lyonnais",
+      "away": "as monaco",
+      "homeStats": {
+        "goals": 1,
+        "shots": 13,
+        "onTarget": 2,
+        "corners": 1
+      },
+      "awayStats": {
+        "goals": 3,
+        "shots": 15,
+        "onTarget": 6,
+        "corners": 3
       }
     }
   ]
