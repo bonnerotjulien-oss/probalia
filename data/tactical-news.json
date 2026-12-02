@@ -1,10 +1,18 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-30T21:40:06.418Z",
+  "fetchedAt": "2026-12-02T06:08:23.412Z",
   "sources": [
     "RMC Sport Ligue 1"
   ],
   "articles": [
+    {
+      "title": "Vinicius, Estevao, Kroupi… qui serait la recrue idéale pour le PSG ?",
+      "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-vinicius-estevao-kroupi-qui-serait-la-recrue-ideale-pour-le-psg_VN-202612010870.html",
+      "publishedAt": "2026-12-01T19:41:01.000Z",
+      "source": "RMC Sport Ligue 1",
+      "reviewed": false,
+      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
+    },
     {
       "title": "\"On a touché le fond\": Rothen et Dugarry consternés par le niveau actuel de la Ligue 1",
       "url": "https://rmcsport.bfmtv.com/football/ligue-1/on-a-touche-le-fond-rothen-et-dugarry-consternes-par-le-niveau-actuel-de-la-ligue-1_AV-202611300761.html",
@@ -632,14 +640,6 @@
     {
       "title": "PSG - Lyon : sur quelle chaîne et à quelle heure regarder le match de Ligue 1 en direct ce dimanche ?",
       "url": "https://rmcsport.bfmtv.com/football/ligue-1/psg-lyon-sur-quelle-chaine-et-a-quelle-heure-regarder-le-match-de-ligue-1-en-direct-ce-dimanche_AN-202610250008.html",
-      "publishedAt": "2026-10-26T05:10:00.000Z",
-      "source": "RMC Sport Ligue 1",
-      "reviewed": false,
-      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
-    },
-    {
-      "title": "PSG - OL : le match de Ligue 1 le plus attendu de la semaine est à suivre en direct et en streaming sur cette plateforme",
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/psg-ol-le-match-de-ligue-1-le-plus-attendu-de-la-semaine-est-a-suivre-en-direct-et-en-streaming-sur-cette-plateforme_AB-202610260033.html",
       "publishedAt": "2026-10-26T05:10:00.000Z",
       "source": "RMC Sport Ligue 1",
       "reviewed": false,
