@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "PROBALIA",
-  "updatedAt": "2026-12-04T08:02:14.210Z",
+  "updatedAt": "2026-12-04T20:59:03.078Z",
   "forecastPolicy": "Immutable pre-match 1N2, first available prediction retained; no retroactive market reconstruction",
   "records": [
     {
@@ -862,11 +862,40 @@
       },
       "oddsObservedAt": "2026-11-30T01:27:26.589Z",
       "result": null
+    },
+    {
+      "id": "2026-27|aj auxerre|toulouse fc",
+      "createdAt": "2026-12-04T20:59:03.078Z",
+      "scheduledAt": "2026-12-11T19:45:00Z",
+      "season": "2026-27",
+      "home": "AJ Auxerre",
+      "away": "Toulouse FC",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.3155492303933834,
+      "pN": 0.2876174021940276,
+      "p2": 0.39683336741258934,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.1366406759013988
+      },
+      "odds": {
+        "home": 3.7,
+        "draw": 3.75,
+        "away": 2.1,
+        "bookmakers": {
+          "home": "Betfair",
+          "draw": "Unibet (SE)",
+          "away": "1xBet"
+        }
+      },
+      "oddsObservedAt": "2026-12-04T20:59:02.855Z",
+      "result": null
     }
   ],
   "summary": {
     "n": 21,
-    "pending": 5,
+    "pending": 6,
     "accuracy": 0.6666666666666666,
     "scoreAccuracy": 0.047619047619047616,
     "brier": 0.18118347867388268,
