@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "football-data.org",
-  "fetchedAt": "2026-12-06T01:01:42.504Z",
+  "fetchedAt": "2026-12-06T15:47:59.019Z",
   "competition": "FL1",
   "season": 2026,
   "matches": [
@@ -806,7 +806,7 @@
     {
       "id": 559603,
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "home": "ES Troyes AC",
       "away": "Olympique Lyonnais"
     },

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "PROBALIA",
-  "updatedAt": "2026-12-06T01:01:42.654Z",
+  "updatedAt": "2026-12-06T15:47:59.366Z",
   "forecastPolicy": "Immutable pre-match 1N2, first available prediction retained; no retroactive market reconstruction",
   "records": [
     {
@@ -949,11 +949,40 @@
       },
       "oddsObservedAt": "2026-12-06T01:01:42.538Z",
       "result": null
+    },
+    {
+      "id": "2026-27|fc lorient|lille osc",
+      "createdAt": "2026-12-06T15:47:59.366Z",
+      "scheduledAt": "2026-12-13T14:00:00Z",
+      "season": "2026-27",
+      "home": "FC Lorient",
+      "away": "Lille OSC",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.3002677141930716,
+      "pN": 0.28029850059440437,
+      "p2": 0.4194337852125237,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.1335965489407404
+      },
+      "odds": {
+        "home": 3.41,
+        "draw": 3.31,
+        "away": 2.42,
+        "bookmakers": {
+          "home": "1xBet",
+          "draw": "1xBet",
+          "away": "Betfair"
+        }
+      },
+      "oddsObservedAt": "2026-12-06T15:47:59.068Z",
+      "result": null
     }
   ],
   "summary": {
     "n": 21,
-    "pending": 8,
+    "pending": 9,
     "accuracy": 0.6666666666666666,
     "scoreAccuracy": 0.047619047619047616,
     "brier": 0.18118347867388268,
