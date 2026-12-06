@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "football-data.org",
-  "fetchedAt": "2026-12-05T15:46:49.778Z",
+  "fetchedAt": "2026-12-06T01:01:42.504Z",
   "competition": "FL1",
   "season": 2026,
   "matches": [
@@ -771,35 +771,35 @@
     {
       "id": 559606,
       "utcDate": "2026-12-05T16:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Lille OSC",
       "away": "AJ Auxerre"
     },
     {
       "id": 559604,
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "AS Monaco FC",
       "away": "Angers SCO"
     },
     {
       "id": 559605,
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Racing Club de Lens",
       "away": "Le Havre AC"
     },
     {
       "id": 559610,
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "RC Strasbourg Alsace",
       "away": "FC Lorient"
     },
     {
       "id": 559611,
       "utcDate": "2026-12-05T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Paris FC",
       "away": "Le Mans FC"
     },
