@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "PROBALIA",
-  "updatedAt": "2026-12-06T15:47:59.366Z",
+  "updatedAt": "2026-12-07T01:17:09.723Z",
   "forecastPolicy": "Immutable pre-match 1N2, first available prediction retained; no retroactive market reconstruction",
   "records": [
     {
@@ -978,11 +978,40 @@
       },
       "oddsObservedAt": "2026-12-06T15:47:59.068Z",
       "result": null
+    },
+    {
+      "id": "2026-27|olympique lyonnais|olympique de marseille",
+      "createdAt": "2026-12-07T01:17:09.723Z",
+      "scheduledAt": "2026-12-13T19:45:00Z",
+      "season": "2026-27",
+      "home": "Olympique Lyonnais",
+      "away": "Olympique de Marseille",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.433955162124208,
+      "pN": 0.2545489742997916,
+      "p2": 0.31149586357599907,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.11830614618903798
+      },
+      "odds": {
+        "home": 2.18,
+        "draw": 3.85,
+        "away": 3.41,
+        "bookmakers": {
+          "home": "1xBet",
+          "draw": "LeoVegas (SE)",
+          "away": "1xBet"
+        }
+      },
+      "oddsObservedAt": "2026-12-07T01:17:09.592Z",
+      "result": null
     }
   ],
   "summary": {
     "n": 21,
-    "pending": 9,
+    "pending": 10,
     "accuracy": 0.6666666666666666,
     "scoreAccuracy": 0.047619047619047616,
     "brier": 0.18118347867388268,
