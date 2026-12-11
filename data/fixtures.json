@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "football-data.org",
-  "fetchedAt": "2026-12-10T23:06:27.600Z",
+  "fetchedAt": "2026-12-11T23:43:44.158Z",
   "competition": "FL1",
   "season": 2026,
   "matches": [
@@ -827,7 +827,7 @@
     {
       "id": 559602,
       "utcDate": "2026-12-11T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "AJ Auxerre",
       "away": "Toulouse FC"
     },
