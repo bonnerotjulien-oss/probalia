@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "football-data.co.uk",
-  "fetchedAt": "2026-12-07T20:51:53.975Z",
+  "fetchedAt": "2026-12-11T00:20:59.856Z",
   "results": [
     {
       "season": "2022-23",
@@ -11250,6 +11250,78 @@
       "away": "Monaco",
       "hg": 1,
       "ag": 3
+    },
+    {
+      "season": "2026-27",
+      "date": "2026-12-04",
+      "home": "Toulouse",
+      "away": "Paris SG",
+      "hg": 0,
+      "ag": 2
+    },
+    {
+      "season": "2026-27",
+      "date": "2026-12-05",
+      "home": "Lille",
+      "away": "Auxerre",
+      "hg": 1,
+      "ag": 1
+    },
+    {
+      "season": "2026-27",
+      "date": "2026-12-05",
+      "home": "Lens",
+      "away": "Le Havre",
+      "hg": 0,
+      "ag": 1
+    },
+    {
+      "season": "2026-27",
+      "date": "2026-12-05",
+      "home": "Monaco",
+      "away": "Angers",
+      "hg": 2,
+      "ag": 1
+    },
+    {
+      "season": "2026-27",
+      "date": "2026-12-05",
+      "home": "Paris FC",
+      "away": "Le Mans",
+      "hg": 0,
+      "ag": 0
+    },
+    {
+      "season": "2026-27",
+      "date": "2026-12-05",
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "hg": 0,
+      "ag": 2
+    },
+    {
+      "season": "2026-27",
+      "date": "2026-12-06",
+      "home": "Troyes",
+      "away": "Lyon",
+      "hg": 1,
+      "ag": 2
+    },
+    {
+      "season": "2026-27",
+      "date": "2026-12-06",
+      "home": "Rennes",
+      "away": "Brest",
+      "hg": 4,
+      "ag": 3
+    },
+    {
+      "season": "2026-27",
+      "date": "2026-12-06",
+      "home": "Marseille",
+      "away": "Nice",
+      "hg": 1,
+      "ag": 0
     }
   ]
 }
