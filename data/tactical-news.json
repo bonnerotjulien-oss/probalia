@@ -1,10 +1,50 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-13T00:33:17.049Z",
+  "fetchedAt": "2026-12-14T00:08:43.033Z",
   "sources": [
     "RMC Sport Ligue 1"
   ],
   "articles": [
+    {
+      "title": "OL 1-2 OM : Frustration, blessures et manque de présence devant… Merah explique l'inefficacité lyonnaise",
+      "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-ol-1-2-om-frustration-blessures-et-manque-de-presence-devant-merah-explique-l-inefficacite-lyonnaise_VN-202612130464.html",
+      "publishedAt": "2026-12-13T22:15:12.000Z",
+      "source": "RMC Sport Ligue 1",
+      "reviewed": false,
+      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
+    },
+    {
+      "title": "OL-OM: \"C'était un entraîneur par défaut pour eux\", Dupraz explique la différence de perception de Genesio entre Lyon et Marseille",
+      "url": "https://rmcsport.bfmtv.com/football/ligue-1/ol-om-c-etait-un-entraineur-par-defaut-pour-eux-dupraz-explique-la-difference-de-perception-de-genesio-entre-lyon-et-marseille_AV-202612130177.html",
+      "publishedAt": "2026-12-13T09:18:35.000Z",
+      "source": "RMC Sport Ligue 1",
+      "reviewed": false,
+      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
+    },
+    {
+      "title": "Rennes - Monaco : sur quelle chaîne et à quelle heure regarder le match de Ligue 1 en direct ?",
+      "url": "https://rmcsport.bfmtv.com/football/ligue-1/rennes-monaco-sur-quelle-chaine-et-a-quelle-heure-regarder-le-match-de-ligue-1-en-direct_AN-202612130011.html",
+      "publishedAt": "2026-12-13T05:30:00.000Z",
+      "source": "RMC Sport Ligue 1",
+      "reviewed": false,
+      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
+    },
+    {
+      "title": "Lyon - OM : sur quelle chaîne TV et à quelle heure regarder le match de Ligue 1 en direct ?",
+      "url": "https://rmcsport.bfmtv.com/football/ligue-1/lyon-om-sur-quelle-chaine-tv-et-a-quelle-heure-regarder-le-match-de-ligue-1-en-direct_AN-202612130012.html",
+      "publishedAt": "2026-12-13T05:20:00.000Z",
+      "source": "RMC Sport Ligue 1",
+      "reviewed": false,
+      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
+    },
+    {
+      "title": "Lorient - Lille : sur quelle chaîne et à quelle heure regarder le match de Ligue 1 en direct ?",
+      "url": "https://rmcsport.bfmtv.com/football/ligue-1/lorient-lille-sur-quelle-chaine-et-a-quelle-heure-regarder-le-match-de-ligue-1-en-direct_AN-202612130010.html",
+      "publishedAt": "2026-12-13T05:00:00.000Z",
+      "source": "RMC Sport Ligue 1",
+      "reviewed": false,
+      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
+    },
     {
       "title": "Nice-Lens: semaine parfaite pour les Sang et Or qui retrouvent la victoire en Ligue 1",
       "url": "https://rmcsport.bfmtv.com/football/ligue-1/direct-nice-lens-suivez-le-match-de-la-14e-journee-de-ligue-en-live_LS-202612120294.html",
@@ -601,46 +641,6 @@
       "title": "Rennes - Lille : à quelle heure et sur quelle chaîne regarder le match de Ligue 1 en direct ?",
       "url": "https://rmcsport.bfmtv.com/football/ligue-1/rennes-lille-a-quelle-heure-et-sur-quelle-chaine-regarder-le-match-de-ligue-1-en-direct_AN-202611080023.html",
       "publishedAt": "2026-11-08T04:46:00.000Z",
-      "source": "RMC Sport Ligue 1",
-      "reviewed": false,
-      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
-    },
-    {
-      "title": "Lens - OM : Des efforts \"comme un 5ème défenseur\", Genesio loue les \"nets progrès\" de Paixao",
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-lens-om-des-efforts-comme-un-5eme-defenseur-genesio-loue-les-nets-progres-de-paixao_VN-202611070266.html",
-      "publishedAt": "2026-11-07T12:16:26.000Z",
-      "source": "RMC Sport Ligue 1",
-      "reviewed": false,
-      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
-    },
-    {
-      "title": "DIRECT. PSG-Troyes: suivez en live le match de la 10e journée de Ligue 1",
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/direct-psg-troyes-suivez-en-live-le-match-de-la-10e-journee-de-ligue-1_LS-202611070202.html",
-      "publishedAt": "2026-11-07T10:23:02.000Z",
-      "source": "RMC Sport Ligue 1",
-      "reviewed": false,
-      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
-    },
-    {
-      "title": "Ligue 1 : le match Lens - OM, que tous les fans attendent, à suivre en streaming sur cette plateforme",
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/ligue-1-le-match-lens-om-que-tous-les-fans-attendent-a-suivre-en-streaming-sur-cette-plateforme_AB-202611070048.html",
-      "publishedAt": "2026-11-07T05:13:00.000Z",
-      "source": "RMC Sport Ligue 1",
-      "reviewed": false,
-      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
-    },
-    {
-      "title": "PSG - Troyes en direct : sur quelle chaîne TV et à quelle heure regarder le match de Ligue 1 ?",
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/psg-troyes-en-direct-sur-quelle-chaine-tv-et-a-quelle-heure-regarder-le-match-de-ligue-1_AN-202611070029.html",
-      "publishedAt": "2026-11-07T05:05:00.000Z",
-      "source": "RMC Sport Ligue 1",
-      "reviewed": false,
-      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
-    },
-    {
-      "title": "Le Havre: le nouveau président justifie le départ de Digard et promet un entraîneur rapidement",
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/le-havre-le-nouveau-president-justifie-le-depart-de-digard-et-promet-un-entraineur-rapidement_AV-202611060579.html",
-      "publishedAt": "2026-11-06T14:04:21.000Z",
       "source": "RMC Sport Ligue 1",
       "reviewed": false,
       "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
