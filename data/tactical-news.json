@@ -1,10 +1,18 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-14T00:08:43.033Z",
+  "fetchedAt": "2026-12-15T05:40:24.713Z",
   "sources": [
     "RMC Sport Ligue 1"
   ],
   "articles": [
+    {
+      "title": "Ligue 1: la bourde de Benoît Bastien surpris en train de vivement critiquer Clément Turpin",
+      "url": "https://rmcsport.bfmtv.com/football/ligue-1/ligue-1-la-bourde-de-benoit-bastien-surpris-en-train-de-vivement-critiquer-clement-turpin_AV-202612140596.html",
+      "publishedAt": "2026-12-14T15:27:04.000Z",
+      "source": "RMC Sport Ligue 1",
+      "reviewed": false,
+      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
+    },
     {
       "title": "OL 1-2 OM : Frustration, blessures et manque de présence devant… Merah explique l'inefficacité lyonnaise",
       "url": "https://rmcsport.bfmtv.com/football/ligue-1/video-ol-1-2-om-frustration-blessures-et-manque-de-presence-devant-merah-explique-l-inefficacite-lyonnaise_VN-202612130464.html",
@@ -633,14 +641,6 @@
       "title": "Lens - Marseille : sur quelle chaîne TV et à quelle heure regarder le match de Ligue 1 en direct ?",
       "url": "https://rmcsport.bfmtv.com/football/ligue-1/lens-marseille-sur-quelle-chaine-tv-et-a-quelle-heure-regarder-le-match-de-ligue-1-en-direct_AN-202611080024.html",
       "publishedAt": "2026-11-08T05:00:00.000Z",
-      "source": "RMC Sport Ligue 1",
-      "reviewed": false,
-      "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
-    },
-    {
-      "title": "Rennes - Lille : à quelle heure et sur quelle chaîne regarder le match de Ligue 1 en direct ?",
-      "url": "https://rmcsport.bfmtv.com/football/ligue-1/rennes-lille-a-quelle-heure-et-sur-quelle-chaine-regarder-le-match-de-ligue-1-en-direct_AN-202611080023.html",
-      "publishedAt": "2026-11-08T04:46:00.000Z",
       "source": "RMC Sport Ligue 1",
       "reviewed": false,
       "note": "À lire et vérifier : ce titre ne constitue pas une observation tactique."
