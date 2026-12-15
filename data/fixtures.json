@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "football-data.org",
-  "fetchedAt": "2026-12-13T21:56:15.448Z",
+  "fetchedAt": "2026-12-15T02:10:47.114Z",
   "competition": "FL1",
   "season": 2026,
   "matches": [
@@ -869,21 +869,21 @@
     {
       "id": 559601,
       "utcDate": "2026-12-13T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "FC Lorient",
       "away": "Lille OSC"
     },
     {
       "id": 559600,
       "utcDate": "2026-12-13T16:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Stade Rennais FC 1901",
       "away": "AS Monaco FC"
     },
     {
       "id": 559594,
       "utcDate": "2026-12-13T19:45:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "home": "Olympique Lyonnais",
       "away": "Olympique de Marseille"
     },
