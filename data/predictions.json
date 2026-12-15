@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "PROBALIA",
-  "updatedAt": "2026-12-15T02:10:47.435Z",
+  "updatedAt": "2026-12-15T03:48:59.141Z",
   "forecastPolicy": "Immutable pre-match 1N2, first available prediction retained; no retroactive market reconstruction",
   "records": [
     {
@@ -915,7 +915,12 @@
         }
       },
       "oddsObservedAt": "2026-12-04T20:59:02.855Z",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 1,
+        "date": "2026-12-11",
+        "settledAt": "2026-12-15T03:48:59.141Z"
+      }
     },
     {
       "id": "2026-27|paris saint germain|paris fc",
@@ -944,7 +949,12 @@
         }
       },
       "oddsObservedAt": "2026-12-06T01:01:42.538Z",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 0,
+        "date": "2026-12-12",
+        "settledAt": "2026-12-15T03:48:59.141Z"
+      }
     },
     {
       "id": "2026-27|angers sco|rc strasbourg",
@@ -973,7 +983,12 @@
         }
       },
       "oddsObservedAt": "2026-12-06T01:01:42.538Z",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 0,
+        "date": "2026-12-12",
+        "settledAt": "2026-12-15T03:48:59.141Z"
+      }
     },
     {
       "id": "2026-27|fc lorient|lille osc",
@@ -1002,7 +1017,12 @@
         }
       },
       "oddsObservedAt": "2026-12-06T15:47:59.068Z",
-      "result": null
+      "result": {
+        "home": 2,
+        "away": 0,
+        "date": "2026-12-13",
+        "settledAt": "2026-12-15T03:48:59.141Z"
+      }
     },
     {
       "id": "2026-27|olympique lyonnais|olympique de marseille",
@@ -1031,30 +1051,35 @@
         }
       },
       "oddsObservedAt": "2026-12-07T01:17:09.592Z",
-      "result": null
+      "result": {
+        "home": 1,
+        "away": 2,
+        "date": "2026-12-13",
+        "settledAt": "2026-12-15T03:48:59.141Z"
+      }
     }
   ],
   "summary": {
-    "n": 26,
-    "pending": 5,
-    "accuracy": 0.6538461538461539,
-    "scoreAccuracy": 0.07692307692307693,
-    "brier": 0.17725656073917254,
-    "logloss": 0.9056662042810153,
-    "quoted": 26,
-    "flatProfit": 7.28,
+    "n": 31,
+    "pending": 0,
+    "accuracy": 0.5806451612903226,
+    "scoreAccuracy": 0.0967741935483871,
+    "brier": 0.18467054237348993,
+    "logloss": 0.9366759832814845,
+    "quoted": 31,
+    "flatProfit": 3.8000000000000007,
     "calibration": [
       {
         "range": "20–40 %",
-        "n": 6,
-        "predicted": 0.3865510099024549,
-        "observed": 0.6666666666666666
+        "n": 7,
+        "predicted": 0.38801991811818837,
+        "observed": 0.5714285714285714
       },
       {
         "range": "40–60 %",
-        "n": 15,
-        "predicted": 0.5048782804814795,
-        "observed": 0.6
+        "n": 19,
+        "predicted": 0.500799370925423,
+        "observed": 0.5263157894736842
       },
       {
         "range": "60–80 %",

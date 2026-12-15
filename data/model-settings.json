@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "trainedAt": "2026-12-11T00:20:59.903Z",
-  "totalResults": 1415,
+  "trainedAt": "2026-12-15T03:48:55.829Z",
+  "totalResults": 1424,
   "method": "chronological walk-forward, frozen candidate grid; independent final holdout; logarithmic loss + Brier safety check",
   "warning": "Validation historique uniquement, pas de garantie de rentabilité, pas de données tactiques ni de cotes",
   "status": "baseline",
@@ -19,90 +19,90 @@
   "reason": "Le modèle de référence reste le meilleur à l’entraînement.",
   "selectedOnTraining": "reference",
   "training": {
-    "first": "2025-12-07",
-    "last": "2026-09-06",
+    "first": "2025-12-14",
+    "last": "2026-09-13",
     "n": 200,
     "reference": {
       "id": "reference",
       "n": 200,
-      "logloss": 1.0378627307954007,
-      "brier": 0.20806369043891937
+      "logloss": 1.0488877363637952,
+      "brier": 0.21052950994310507
     },
     "selected": {
       "id": "reference",
       "n": 200,
-      "logloss": 1.0378627307954007,
-      "brier": 0.20806369043891937
+      "logloss": 1.0488877363637952,
+      "brier": 0.21052950994310507
     }
   },
   "validation": {
-    "first": "2026-09-11",
-    "last": "2026-12-06",
+    "first": "2026-09-18",
+    "last": "2026-12-13",
     "reference": {
       "n": 90,
-      "logloss": 0.9764068914264429,
-      "brier": 0.19294922607667858
+      "logloss": 0.9809728298368896,
+      "brier": 0.19440020740164338
     },
     "challenger": {
       "n": 90,
-      "logloss": 0.9764068914264429,
-      "brier": 0.19294922607667858
+      "logloss": 0.9809728298368896,
+      "brier": 0.19440020740164338
     }
   },
   "testedCandidates": [
     {
       "id": "reference",
       "n": 200,
-      "logloss": 1.0378627307954007,
-      "brier": 0.20806369043891937
+      "logloss": 1.0488877363637952,
+      "brier": 0.21052950994310507
     },
     {
       "id": "forme-recente",
       "n": 200,
-      "logloss": 1.040135422809833,
-      "brier": 0.20854536175593716
+      "logloss": 1.0516933761741507,
+      "brier": 0.21114677477367802
     },
     {
       "id": "forme-longue",
       "n": 200,
-      "logloss": 1.0360502285996338,
-      "brier": 0.2077312830089369
+      "logloss": 1.0464796981598676,
+      "brier": 0.2100421781872647
     },
     {
       "id": "prudence-fortes",
       "n": 200,
-      "logloss": 1.0395482384645864,
-      "brier": 0.20842415496589184
+      "logloss": 1.0499861109756186,
+      "brier": 0.21076142861003333
     },
     {
       "id": "forme-sensible",
       "n": 200,
-      "logloss": 1.0387039591386773,
-      "brier": 0.20825247048441844
+      "logloss": 1.05015597961735,
+      "brier": 0.2108078126703776
     },
     {
       "id": "elo-doux",
       "n": 200,
-      "logloss": 1.0394570162273444,
-      "brier": 0.20842824291132292
+      "logloss": 1.0504436979489156,
+      "brier": 0.21089012958323702
     },
     {
       "id": "elo-renforce",
       "n": 200,
-      "logloss": 1.0365972504026986,
-      "brier": 0.20777686726823222
+      "logloss": 1.0476570789622976,
+      "brier": 0.2102458668153737
     },
     {
       "id": "nul-frequent",
       "n": 200,
-      "logloss": 1.037115513545156,
-      "brier": 0.20790201288173096
+      "logloss": 1.0472516222394792,
+      "brier": 0.2101893895038549
     },
     {
       "id": "nul-modere",
       "n": 200,
-      "logloss": 1.0390692426591424,
-      "brier": 0.20830371382807886
+      "logloss": 1.0510050836927265,
+      "brier": 0.21094812436876506
     }
   ]
 }
