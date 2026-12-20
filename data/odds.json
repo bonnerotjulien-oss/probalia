@@ -1,10 +1,10 @@
 {
   "version": 1,
   "source": "the-odds-api.com",
-  "fetchedAt": "2026-12-19T22:18:14.870Z",
+  "fetchedAt": "2026-12-20T12:36:57.575Z",
   "market": "h2h",
   "region": "eu",
-  "remainingCredits": 474,
+  "remainingCredits": 473,
   "events": [
     {
       "home": "Brest",
@@ -14,17 +14,17 @@
         "home": {
           "price": 2.83,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         },
         "draw": {
           "price": 3.75,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:35Z"
         },
         "away": {
           "price": 2.65,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         }
       },
       "consensus": {
@@ -44,25 +44,25 @@
         "home": {
           "price": 2.02,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         },
         "draw": {
           "price": 3.85,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:35Z"
         },
         "away": {
           "price": 3.9,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         }
       },
       "consensus": {
         "bookmakers": 18,
         "probabilities": {
-          "home": 0.48902195608782434,
-          "draw": 0.2554890219560878,
-          "away": 0.2554890219560878
+          "home": 0.4898676033504458,
+          "draw": 0.25420156714401504,
+          "away": 0.255930829505539
         }
       }
     },
@@ -74,17 +74,17 @@
         "home": {
           "price": 1.55,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         },
         "draw": {
           "price": 4.7,
           "bookmaker": "Tipico",
-          "updatedAt": "2026-12-19T22:17:29Z"
+          "updatedAt": "2026-12-20T12:36:14Z"
         },
         "away": {
           "price": 6.47,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         }
       },
       "consensus": {
@@ -104,17 +104,17 @@
         "home": {
           "price": 1.81,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:35Z"
         },
         "draw": {
           "price": 3.9,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         },
         "away": {
-          "price": 5.2,
+          "price": 5.3,
           "bookmaker": "Betfair",
-          "updatedAt": "2026-12-19T22:18:01Z"
+          "updatedAt": "2026-12-20T12:36:57Z"
         }
       },
       "consensus": {
@@ -134,17 +134,17 @@
         "home": {
           "price": 3.77,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         },
         "draw": {
           "price": 3.9,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:35Z"
         },
         "away": {
           "price": 2.06,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         }
       },
       "consensus": {
@@ -164,17 +164,17 @@
         "home": {
           "price": 4.42,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         },
         "draw": {
           "price": 3.8,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:35Z"
         },
         "away": {
           "price": 1.97,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         }
       },
       "consensus": {
@@ -194,17 +194,17 @@
         "home": {
           "price": 1.41,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         },
         "draw": {
           "price": 5.5,
           "bookmaker": "Tipico",
-          "updatedAt": "2026-12-19T22:17:29Z"
+          "updatedAt": "2026-12-20T12:36:14Z"
         },
         "away": {
           "price": 9.5,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:35Z"
         }
       },
       "consensus": {
@@ -224,25 +224,25 @@
         "home": {
           "price": 2.01,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         },
         "draw": {
           "price": 3.85,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:35Z"
         },
         "away": {
           "price": 4.4,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:35Z"
         }
       },
       "consensus": {
         "bookmakers": 17,
         "probabilities": {
-          "home": 0.488763150659161,
-          "draw": 0.26812149979016825,
-          "away": 0.24311534955067077
+          "home": 0.48269283183428735,
+          "draw": 0.27282638321068414,
+          "away": 0.2444807849550286
         }
       }
     },
@@ -254,17 +254,17 @@
         "home": {
           "price": 5,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:35Z"
         },
         "draw": {
           "price": 4.75,
           "bookmaker": "Coolbet",
-          "updatedAt": "2026-12-19T22:17:15Z"
+          "updatedAt": "2026-12-20T12:36:37Z"
         },
         "away": {
           "price": 1.7,
           "bookmaker": "1xBet",
-          "updatedAt": "2026-12-19T22:17:36Z"
+          "updatedAt": "2026-12-20T12:36:11Z"
         }
       },
       "consensus": {
