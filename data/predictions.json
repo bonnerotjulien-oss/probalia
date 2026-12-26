@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "PROBALIA",
-  "updatedAt": "2026-12-26T13:26:27.737Z",
+  "updatedAt": "2026-12-26T22:51:14.031Z",
   "forecastPolicy": "Immutable pre-match 1N2, first available prediction retained; no retroactive market reconstruction",
   "records": [
     {
@@ -1057,11 +1057,127 @@
         "date": "2026-12-13",
         "settledAt": "2026-12-15T03:48:59.141Z"
       }
+    },
+    {
+      "id": "2026-27|stade brestois|olympique de marseille",
+      "createdAt": "2026-12-26T22:51:14.031Z",
+      "scheduledAt": "2027-01-02T16:00:00Z",
+      "season": "2026-27",
+      "home": "Stade Brestois 29",
+      "away": "Olympique de Marseille",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.3641905472832277,
+      "pN": 0.26719776228101977,
+      "p2": 0.36861169043575187,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.12639733403816816
+      },
+      "odds": {
+        "home": 2.83,
+        "draw": 3.72,
+        "away": 2.65,
+        "bookmakers": {
+          "home": "1xBet",
+          "draw": "Pinnacle",
+          "away": "1xBet"
+        }
+      },
+      "oddsObservedAt": "2026-12-26T22:51:13.843Z",
+      "result": null
+    },
+    {
+      "id": "2026-27|toulouse fc|angers sco",
+      "createdAt": "2026-12-26T22:51:14.031Z",
+      "scheduledAt": "2027-01-02T20:00:00Z",
+      "season": "2026-27",
+      "home": "Toulouse FC",
+      "away": "Angers SCO",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.5224890204259827,
+      "pN": 0.2572695928467987,
+      "p2": 0.22024138672721902,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.12270637556776672
+      },
+      "odds": {
+        "home": 1.55,
+        "draw": 4.7,
+        "away": 6.47,
+        "bookmakers": {
+          "home": "1xBet",
+          "draw": "Tipico",
+          "away": "1xBet"
+        }
+      },
+      "oddsObservedAt": "2026-12-26T22:51:13.843Z",
+      "result": null
+    },
+    {
+      "id": "2026-27|as monaco|ogc nice",
+      "createdAt": "2026-12-26T22:51:14.031Z",
+      "scheduledAt": "2027-01-02T20:00:00Z",
+      "season": "2026-27",
+      "home": "AS Monaco FC",
+      "away": "OGC Nice",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.5308385406417692,
+      "pN": 0.24979333253620029,
+      "p2": 0.21936812682203033,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.11886398132221772
+      },
+      "odds": {
+        "home": 2.02,
+        "draw": 3.85,
+        "away": 3.9,
+        "bookmakers": {
+          "home": "1xBet",
+          "draw": "Unibet (SE)",
+          "away": "1xBet"
+        }
+      },
+      "oddsObservedAt": "2026-12-26T22:51:13.843Z",
+      "result": null
+    },
+    {
+      "id": "2026-27|fc lorient|aj auxerre",
+      "createdAt": "2026-12-26T22:51:14.031Z",
+      "scheduledAt": "2027-01-02T20:00:00Z",
+      "season": "2026-27",
+      "home": "FC Lorient",
+      "away": "AJ Auxerre",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.5098245727370273,
+      "pN": 0.24362119110994956,
+      "p2": 0.24655423615302305,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.11359040922429219
+      },
+      "odds": {
+        "home": 1.81,
+        "draw": 3.9,
+        "away": 5.18,
+        "bookmakers": {
+          "home": "Unibet (SE)",
+          "draw": "1xBet",
+          "away": "1xBet"
+        }
+      },
+      "oddsObservedAt": "2026-12-26T22:51:13.843Z",
+      "result": null
     }
   ],
   "summary": {
     "n": 31,
-    "pending": 0,
+    "pending": 4,
     "accuracy": 0.5806451612903226,
     "scoreAccuracy": 0.0967741935483871,
     "brier": 0.18467054237348993,
