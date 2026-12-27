@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "PROBALIA",
-  "updatedAt": "2026-12-27T13:37:44.186Z",
+  "updatedAt": "2026-12-27T22:57:33.623Z",
   "forecastPolicy": "Immutable pre-match 1N2, first available prediction retained; no retroactive market reconstruction",
   "records": [
     {
@@ -1173,11 +1173,69 @@
       },
       "oddsObservedAt": "2026-12-26T22:51:13.843Z",
       "result": null
+    },
+    {
+      "id": "2026-27|paris fc|le havre ac",
+      "createdAt": "2026-12-27T22:57:33.623Z",
+      "scheduledAt": "2027-01-03T16:15:00Z",
+      "season": "2026-27",
+      "home": "Paris FC",
+      "away": "Le Havre AC",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.5776154255852275,
+      "pN": 0.22900606129674134,
+      "p2": 0.19337851311803161,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.10762451284638026
+      },
+      "odds": {
+        "home": 1.37,
+        "draw": 5.7,
+        "away": 9.5,
+        "bookmakers": {
+          "home": "1xBet",
+          "draw": "Winamax (DE)",
+          "away": "Unibet (SE)"
+        }
+      },
+      "oddsObservedAt": "2026-12-27T22:57:33.426Z",
+      "result": null
+    },
+    {
+      "id": "2026-27|lille osc|rc strasbourg",
+      "createdAt": "2026-12-27T22:57:33.623Z",
+      "scheduledAt": "2027-01-03T16:15:00Z",
+      "season": "2026-27",
+      "home": "Lille OSC",
+      "away": "RC Strasbourg Alsace",
+      "modelVersion": "4.5.0-walk-forward-audited:reference",
+      "p1": 0.4723936857069843,
+      "pN": 0.26427785013698,
+      "p2": 0.26332846415603495,
+      "score": {
+        "home": 1,
+        "away": 1,
+        "p": 0.12588613836858215
+      },
+      "odds": {
+        "home": 2.01,
+        "draw": 3.8,
+        "away": 4.35,
+        "bookmakers": {
+          "home": "1xBet",
+          "draw": "Unibet (SE)",
+          "away": "Unibet (SE)"
+        }
+      },
+      "oddsObservedAt": "2026-12-27T22:57:33.426Z",
+      "result": null
     }
   ],
   "summary": {
     "n": 31,
-    "pending": 4,
+    "pending": 6,
     "accuracy": 0.5806451612903226,
     "scoreAccuracy": 0.0967741935483871,
     "brier": 0.18467054237348993,
