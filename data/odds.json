@@ -1,10 +1,10 @@
 {
   "version": 1,
   "source": "the-odds-api.com",
-  "fetchedAt": "2027-01-01T15:09:01.537Z",
+  "fetchedAt": "2027-01-02T00:48:33.547Z",
   "market": "h2h",
   "region": "eu",
-  "remainingCredits": 498,
+  "remainingCredits": 497,
   "events": [
     {
       "home": "Brest",
@@ -14,25 +14,25 @@
         "home": {
           "price": 2.84,
           "bookmaker": "Betfair",
-          "updatedAt": "2027-01-01T15:09:00Z"
+          "updatedAt": "2027-01-02T00:48:12Z"
         },
         "draw": {
           "price": 3.7,
-          "bookmaker": "Winamax (DE)",
-          "updatedAt": "2027-01-01T15:08:12Z"
+          "bookmaker": "Pinnacle",
+          "updatedAt": "2027-01-02T00:48:20Z"
         },
         "away": {
           "price": 2.65,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.34801136363636365,
-          "draw": 0.26846590909090906,
-          "away": 0.38352272727272724
+          "home": 0.34855477289288317,
+          "draw": 0.268885110517367,
+          "away": 0.3825601165897498
         }
       }
     },
@@ -44,25 +44,25 @@
         "home": {
           "price": 2.02,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 3.9,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
-          "price": 4,
-          "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "price": 4.1,
+          "bookmaker": "Betfair",
+          "updatedAt": "2027-01-02T00:48:12Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.4910532227715334,
-          "draw": 0.2548168074922551,
-          "away": 0.2541299697362113
+          "home": 0.49238794847226663,
+          "draw": 0.25550942190993287,
+          "away": 0.2521026296178005
         }
       }
     },
@@ -72,27 +72,27 @@
       "commenceTime": "2027-01-02T20:00:00Z",
       "best": {
         "home": {
-          "price": 1.55,
+          "price": 1.54,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
-          "price": 4.9,
+          "price": 4.8,
           "bookmaker": "Betfair",
-          "updatedAt": "2027-01-01T15:09:00Z"
+          "updatedAt": "2027-01-02T00:48:12Z"
         },
         "away": {
           "price": 7,
           "bookmaker": "Betfair",
-          "updatedAt": "2027-01-01T15:09:00Z"
+          "updatedAt": "2027-01-02T00:48:12Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.6379184196085604,
-          "draw": 0.20980428022681544,
-          "away": 0.15227730016462412
+          "home": 0.6383426664566118,
+          "draw": 0.21040344872033573,
+          "away": 0.15125388482305258
         }
       }
     },
@@ -102,27 +102,27 @@
       "commenceTime": "2027-01-02T20:00:00Z",
       "best": {
         "home": {
-          "price": 1.69,
-          "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "price": 1.67,
+          "bookmaker": "Unibet (SE)",
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
-          "price": 4,
-          "bookmaker": "Pinnacle",
-          "updatedAt": "2027-01-01T15:08:59Z"
+          "price": 4.1,
+          "bookmaker": "Betfair",
+          "updatedAt": "2027-01-02T00:48:12Z"
         },
         "away": {
-          "price": 6.6,
+          "price": 6.8,
           "bookmaker": "Betfair",
-          "updatedAt": "2027-01-01T15:09:00Z"
+          "updatedAt": "2027-01-02T00:48:12Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.5903599830024888,
-          "draw": 0.24433922175681422,
-          "away": 0.16530079524069688
+          "home": 0.5922355737488446,
+          "draw": 0.24296844051234656,
+          "away": 0.16479598573880894
         }
       }
     },
@@ -132,27 +132,27 @@
       "commenceTime": "2027-01-02T20:00:00Z",
       "best": {
         "home": {
-          "price": 3.8,
+          "price": 3.85,
           "bookmaker": "Betfair",
-          "updatedAt": "2027-01-01T15:09:00Z"
+          "updatedAt": "2027-01-02T00:48:12Z"
         },
         "draw": {
           "price": 4,
           "bookmaker": "Betfair",
-          "updatedAt": "2027-01-01T15:09:00Z"
+          "updatedAt": "2027-01-02T00:48:12Z"
         },
         "away": {
           "price": 2.06,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.2702872681532969,
-          "draw": 0.2519322073332994,
-          "away": 0.4777805245134037
+          "home": 0.26553943789664547,
+          "draw": 0.2510426110607434,
+          "away": 0.483417951042611
         }
       }
     },
@@ -164,25 +164,25 @@
         "home": {
           "price": 4.16,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 3.75,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 2.04,
           "bookmaker": "Betfair",
-          "updatedAt": "2027-01-01T15:09:00Z"
+          "updatedAt": "2027-01-02T00:48:12Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.24786635191574355,
-          "draw": 0.2691120392228073,
-          "away": 0.483021608861449
+          "home": 0.24737671940412115,
+          "draw": 0.2692872288370575,
+          "away": 0.48333605175882133
         }
       }
     },
@@ -194,25 +194,25 @@
         "home": {
           "price": 1.37,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 5.6,
-          "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "bookmaker": "Winamax (DE)",
+          "updatedAt": "2027-01-02T00:47:43Z"
         },
         "away": {
           "price": 9.5,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.7103468163868242,
-          "draw": 0.17808694833359817,
-          "away": 0.11156623527957767
+          "home": 0.7105229953946123,
+          "draw": 0.17830105356128953,
+          "away": 0.11117595104409816
         }
       }
     },
@@ -224,25 +224,25 @@
         "home": {
           "price": 1.95,
           "bookmaker": "GTbets",
-          "updatedAt": "2027-01-01T15:08:10Z"
+          "updatedAt": "2027-01-02T00:47:41Z"
         },
         "draw": {
           "price": 3.75,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 4.32,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.5001056561245333,
-          "draw": 0.26484468549693596,
-          "away": 0.23504965837853067
+          "home": 0.5047515189281818,
+          "draw": 0.262190372332139,
+          "away": 0.23305810873967908
         }
       }
     },
@@ -252,27 +252,27 @@
       "commenceTime": "2027-01-03T19:45:00Z",
       "best": {
         "home": {
-          "price": 5.3,
+          "price": 5.4,
           "bookmaker": "Betfair",
-          "updatedAt": "2027-01-01T15:09:00Z"
+          "updatedAt": "2027-01-02T00:48:12Z"
         },
         "draw": {
           "price": 4.8,
           "bookmaker": "Betfair",
-          "updatedAt": "2027-01-01T15:09:00Z"
+          "updatedAt": "2027-01-02T00:48:12Z"
         },
         "away": {
           "price": 1.67,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
         "bookmakers": 22,
         "probabilities": {
-          "home": 0.1947402738535101,
-          "draw": 0.21191045424907626,
-          "away": 0.5933492718974136
+          "home": 0.1934761839770711,
+          "draw": 0.21400300259314867,
+          "away": 0.5925208134297802
         }
       }
     },
@@ -284,25 +284,25 @@
         "home": {
           "price": 2.4,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 3.6,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 3.2,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
-        "bookmakers": 12,
+        "bookmakers": 13,
         "probabilities": {
-          "home": 0.41854368401782516,
-          "draw": 0.27291006297068715,
-          "away": 0.30854625301148764
+          "home": 0.42027342607762164,
+          "draw": 0.27244469190496984,
+          "away": 0.30728188201740864
         }
       }
     },
@@ -314,17 +314,17 @@
         "home": {
           "price": 15.5,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 8.55,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 1.2,
           "bookmaker": "Winamax (DE)",
-          "updatedAt": "2027-01-01T15:08:12Z"
+          "updatedAt": "2027-01-02T00:47:43Z"
         }
       },
       "consensus": {
@@ -344,17 +344,17 @@
         "home": {
           "price": 2.73,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 3.7,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 2.66,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
@@ -374,25 +374,25 @@
         "home": {
           "price": 1.56,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 4.75,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 6.11,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
         "bookmakers": 12,
         "probabilities": {
-          "home": 0.620116887111658,
-          "draw": 0.20762842202399262,
-          "away": 0.17225469086434944
+          "home": 0.6210984202894864,
+          "draw": 0.2079570603647834,
+          "away": 0.17094451934573018
         }
       }
     },
@@ -404,17 +404,17 @@
         "home": {
           "price": 1.81,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 4.1,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 4.78,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
@@ -434,17 +434,17 @@
         "home": {
           "price": 2.23,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 4.1,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 3.21,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
@@ -464,17 +464,17 @@
         "home": {
           "price": 1.72,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 4.5,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 4.92,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
@@ -494,17 +494,17 @@
         "home": {
           "price": 1.67,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 4.5,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 5.5,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
@@ -524,25 +524,25 @@
         "home": {
           "price": 1.86,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "draw": {
           "price": 3.85,
           "bookmaker": "Unibet (SE)",
-          "updatedAt": "2027-01-01T15:08:45Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         },
         "away": {
           "price": 4.62,
           "bookmaker": "1xBet",
-          "updatedAt": "2027-01-01T15:08:58Z"
+          "updatedAt": "2027-01-02T00:47:56Z"
         }
       },
       "consensus": {
         "bookmakers": 12,
         "probabilities": {
-          "home": 0.5194400518910118,
-          "draw": 0.25864532238986937,
-          "away": 0.2219146257191187
+          "home": 0.5164412565354535,
+          "draw": 0.2589379077906927,
+          "away": 0.22462083567385388
         }
       }
     }
