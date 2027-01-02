@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "football-data.org",
-  "fetchedAt": "2027-01-02T00:48:33.512Z",
+  "fetchedAt": "2027-01-02T13:54:18.783Z",
   "competition": "FL1",
   "season": 2026,
   "matches": [
@@ -1210,39 +1210,11 @@
       "away": "Stade Rennais FC 1901"
     },
     {
-      "id": 559541,
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "home": "Paris FC",
-      "away": "ES Troyes AC"
-    },
-    {
       "id": 559542,
       "utcDate": "2027-02-13T00:00:00Z",
       "status": "SCHEDULED",
       "home": "Le Mans FC",
       "away": "Paris Saint-Germain FC"
-    },
-    {
-      "id": 559543,
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "home": "FC Lorient",
-      "away": "Le Havre AC"
-    },
-    {
-      "id": 559544,
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "home": "AJ Auxerre",
-      "away": "RC Strasbourg Alsace"
-    },
-    {
-      "id": 559545,
-      "utcDate": "2027-02-13T00:00:00Z",
-      "status": "SCHEDULED",
-      "home": "Toulouse FC",
-      "away": "AS Monaco FC"
     },
     {
       "id": 559546,
@@ -1264,6 +1236,34 @@
       "status": "SCHEDULED",
       "home": "Olympique Lyonnais",
       "away": "Racing Club de Lens"
+    },
+    {
+      "id": 559541,
+      "utcDate": "2027-02-13T19:45:00Z",
+      "status": "TIMED",
+      "home": "Paris FC",
+      "away": "ES Troyes AC"
+    },
+    {
+      "id": 559543,
+      "utcDate": "2027-02-13T19:45:00Z",
+      "status": "TIMED",
+      "home": "FC Lorient",
+      "away": "Le Havre AC"
+    },
+    {
+      "id": 559544,
+      "utcDate": "2027-02-13T19:45:00Z",
+      "status": "TIMED",
+      "home": "AJ Auxerre",
+      "away": "RC Strasbourg Alsace"
+    },
+    {
+      "id": 559545,
+      "utcDate": "2027-02-14T14:00:00Z",
+      "status": "TIMED",
+      "home": "Toulouse FC",
+      "away": "AS Monaco FC"
     },
     {
       "id": 559531,
